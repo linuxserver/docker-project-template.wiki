@@ -224,6 +224,9 @@ Check that the webhook is correct (It should be automatically filled in)
 
 ----------
 
+- Untick Skip push under Advanced in the Docker Build and Publish Section
+
+![](http://i.imgur.com/S6EBEka.png)
 
 
 Please ensure that the readme.md is copied across to docker hub.
